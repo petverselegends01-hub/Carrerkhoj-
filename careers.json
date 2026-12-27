@@ -1,0 +1,210 @@
+[
+  {
+    "id": "software-engineer",
+    "title": "Software Engineer",
+    "category": "Technology",
+    "icon": "💻",
+    "short": "Design, build and maintain apps, websites and software systems.",
+    "overview": "Software engineers create and maintain software.",
+    "work": [
+      "Build websites and mobile apps",
+      "Write and test code",
+      "Fix software bugs",
+      "Work with databases and APIs"
+    ],
+    "pathways": {
+      "10th": [
+        ["Complete Class 10", "Choose a suitable stream for Class 11–12."],
+        ["Diploma route", "Explore a 3-year Computer Science diploma."]
+      ],
+      "12th": [
+        ["Complete Class 12", "Physics and Mathematics are required for many B.Tech programmes."],
+        ["Entrance exams", "Explore JEE Main and state entrance examinations."],
+        ["Choose a course", "B.Tech CSE, BCA or B.Sc. Computer Science."],
+        ["Build skills", "Learn programming, databases and software development."],
+        ["Apply for jobs", "Build projects and practise interviews."]
+      ],
+      "graduation": [
+        ["Build a portfolio", "Create software projects."],
+        ["Apply for jobs", "Check employer requirements."]
+      ]
+    },
+    "exams": ["JEE Main", "State Engineering Entrance Exams"],
+    "courses": [
+      ["B.Tech Computer Science", "4 years"],
+      ["BCA", "3–4 years"],
+      ["B.Sc. Computer Science", "3–4 years"]
+    ],
+    "skills": ["Python", "Java", "C++", "Problem Solving", "SQL", "Git"],
+    "specializations": ["Frontend", "Backend", "AI and ML", "Cybersecurity"],
+    "workplaces": ["IT Companies", "Startups", "Government Sector"],
+    "challenges": ["Continuous learning", "Competitive job market"],
+    "notes": "Course and admission requirements vary by institution.",
+    "sources": [
+      ["JEE Main", "https://jeemain.nta.nic.in/"],
+      ["JoSAA", "https://josaa.nic.in/"],
+      ["AICTE", "https://www.aicte-india.org/"],
+      ["National Career Service", "https://www.ncs.gov.in/"]
+    ]
+  },
+  {
+    "id": "doctor",
+    "title": "Doctor (MBBS)",
+    "category": "Healthcare",
+    "icon": "🩺",
+    "short": "Diagnose and treat illnesses.",
+    "overview": "Doctors help people maintain and improve their health.",
+    "work": ["Examine patients", "Diagnose illnesses", "Recommend treatments"],
+    "pathways": {
+      "10th": [["Complete Class 10", "Choose PCB in Class 11–12."]],
+      "12th": [
+        ["Complete Class 12", "Meet medical admission eligibility."],
+        ["NEET UG", "Appear in NEET UG."],
+        ["MBBS", "Complete MBBS and internship."]
+      ],
+      "graduation": [["Check eligibility", "A regular graduation degree does not automatically allow MBBS entry."]]
+    },
+    "exams": ["NEET UG"],
+    "courses": [["MBBS", "4.5 years plus 1-year internship"]],
+    "skills": ["Communication", "Scientific Knowledge", "Decision Making"],
+    "specializations": ["Surgery", "Paediatrics", "Radiology"],
+    "workplaces": ["Hospitals", "Clinics", "Medical Colleges"],
+    "challenges": ["Long education", "High responsibility"],
+    "notes": "Check current NEET and NMC rules.",
+    "sources": [["NEET", "https://neet.nta.nic.in/"], ["NMC", "https://www.nmc.org.in/"]]
+  },
+  {
+    "id": "commercial-pilot",
+    "title": "Commercial Pilot",
+    "category": "Aviation",
+    "icon": "✈️",
+    "short": "Operate aircraft professionally.",
+    "overview": "Commercial pilots operate aircraft after completing required training and licensing.",
+    "work": ["Prepare flight plans", "Operate aircraft", "Communicate with air traffic control"],
+    "pathways": {
+      "10th": [["Complete Class 10", "Continue education and check DGCA requirements."]],
+      "12th": [
+        ["Complete Class 12", "Check required subjects."],
+        ["Medical assessment", "Meet DGCA medical standards."],
+        ["Flight training", "Complete approved training and examinations."],
+        ["Obtain licence", "Meet applicable licensing requirements."]
+      ],
+      "graduation": [["Check DGCA rules", "A degree does not replace pilot licensing requirements."]]
+    },
+    "exams": ["DGCA Examinations"],
+    "courses": [["Pilot Training", "Duration varies"]],
+    "skills": ["Communication", "Decision Making", "Technical Knowledge"],
+    "specializations": ["Airline Pilot", "Cargo Pilot"],
+    "workplaces": ["Airlines", "Cargo Operators"],
+    "challenges": ["Training costs", "Strict licensing requirements"],
+    "notes": "Verify current DGCA requirements.",
+    "sources": [["DGCA", "https://www.dgca.gov.in/"]]
+  },
+  {
+    "id": "ias-officer",
+    "title": "IAS Officer",
+    "category": "Government",
+    "icon": "🏛️",
+    "short": "Serve in India's administrative system.",
+    "overview": "IAS officers work in public administration and governance.",
+    "work": ["Implement government policies", "Manage public services", "Coordinate administration"],
+    "pathways": {
+      "10th": [["Complete Class 10", "Continue Class 11–12."]],
+      "12th": [
+        ["Choose graduation", "Any recognised bachelor's degree."],
+        ["Complete graduation", "Meet UPSC eligibility."],
+        ["Apply for UPSC", "Apply for Civil Services Examination."],
+        ["Clear selection", "Prelims, Mains and Interview."]
+      ],
+      "graduation": [["Apply for UPSC", "Check current eligibility and examination notification."]]
+    },
+    "exams": ["UPSC Civil Services Examination"],
+    "courses": [["Bachelor's Degree", "3–4 years"]],
+    "skills": ["Leadership", "Communication", "Decision Making"],
+    "specializations": ["District Administration", "Policy Implementation"],
+    "workplaces": ["District Administration", "Government Departments"],
+    "challenges": ["Highly competitive examination"],
+    "notes": "Check the latest UPSC notification.",
+    "sources": [["UPSC", "https://upsc.gov.in/"]]
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "category": "Technology",
+    "icon": "📊",
+    "short": "Analyse data and help organisations make decisions.",
+    "overview": "Data analysts collect, analyse and explain information.",
+    "work": ["Collect data", "Clean datasets", "Create charts", "Analyse trends"],
+    "pathways": {
+      "10th": [["Complete Class 10", "Build mathematics and computer foundations."]],
+      "12th": [
+        ["Choose graduation", "Consider Mathematics, Statistics or Computer Science."],
+        ["Learn tools", "Learn Excel, SQL and Python."],
+        ["Build projects", "Create data analysis projects."],
+        ["Apply for jobs", "Build a portfolio."]
+      ],
+      "graduation": [["Build portfolio", "Showcase data projects and analytical skills."]]
+    },
+    "exams": ["University-specific entrance exams"],
+    "courses": [["B.Sc. Statistics", "3–4 years"], ["BCA", "3–4 years"]],
+    "skills": ["Excel", "SQL", "Python", "Statistics"],
+    "specializations": ["Business Analyst", "Marketing Analyst"],
+    "workplaces": ["IT Companies", "Banks", "Healthcare"],
+    "challenges": ["Data quality", "Continuous learning"],
+    "notes": "Degree requirements vary by employer.",
+    "sources": [["NCS", "https://www.ncs.gov.in/"], ["SWAYAM", "https://swayam.gov.in/"]]
+  },
+  {
+    "id": "teacher",
+    "title": "School Teacher",
+    "category": "Education",
+    "icon": "📚",
+    "short": "Teach students and support their learning.",
+    "overview": "Teachers educate students through lessons and assessments.",
+    "work": ["Plan lessons", "Teach subjects", "Assess students"],
+    "pathways": {
+      "10th": [["Complete Class 10", "Choose a suitable stream."]],
+      "12th": [
+        ["Choose teacher education", "Explore recognised teacher education programmes."],
+        ["Complete qualification", "Meet teaching qualification requirements."],
+        ["Apply", "Meet applicable recruitment rules."]
+      ],
+      "graduation": [["Complete degree", "Explore B.Ed. and applicable eligibility tests."]]
+    },
+    "exams": ["CTET", "State TET"],
+    "courses": [["B.Ed.", "Usually 2 years after eligible graduation"]],
+    "skills": ["Communication", "Subject Knowledge", "Lesson Planning"],
+    "specializations": ["Primary Teacher", "Secondary Teacher"],
+    "workplaces": ["Government Schools", "Private Schools"],
+    "challenges": ["Classroom management", "Different learning needs"],
+    "notes": "Check current NCTE and recruitment rules.",
+    "sources": [["NCTE", "https://ncte.gov.in/"], ["CTET", "https://ctet.nic.in/"]]
+  },
+  {
+    "id": "graphic-designer",
+    "title": "Graphic Designer",
+    "category": "Creative",
+    "icon": "🎨",
+    "short": "Create visual designs for brands and digital media.",
+    "overview": "Graphic designers communicate ideas through visual content.",
+    "work": ["Create graphics", "Design layouts", "Edit images", "Build visual concepts"],
+    "pathways": {
+      "10th": [["Complete Class 10", "Build drawing and design foundations."]],
+      "12th": [
+        ["Explore courses", "Consider B.Des. or BFA."],
+        ["Learn tools", "Learn graphic design software."],
+        ["Build portfolio", "Create original design projects."],
+        ["Apply for roles", "Explore suitable jobs and freelance opportunities."]
+      ],
+      "graduation": [["Build portfolio", "Show relevant design projects."]]
+    },
+    "exams": ["Design Entrance Examinations"],
+    "courses": [["B.Des.", "Often 4 years"], ["BFA", "Varies"]],
+    "skills": ["Typography", "Colour Theory", "Layout", "Design Software"],
+    "specializations": ["UI Design", "Brand Identity", "Motion Graphics"],
+    "workplaces": ["Design Studios", "Advertising Agencies", "Freelance"],
+    "challenges": ["Frequent revisions", "Competitive portfolios"],
+    "notes": "Course requirements vary by institution.",
+    "sources": [["NID", "https://www.nid.edu/"], ["NCS", "https://www.ncs.gov.in/"]]
+  }
+]
